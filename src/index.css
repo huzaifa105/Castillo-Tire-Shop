@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-blue: #2F8ED8;
+  --color-brand-cream: #E8D7B0;
+  --color-brand-charcoal: #2B2B2B;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-charcoal font-sans;
+  }
+}
+
+.retro-shadow {
+  box-shadow: 4px 4px 0px 0px rgba(43, 43, 43, 0.1);
+}
+
+.retro-button {
+  @apply relative overflow-hidden transition-all duration-200 active:translate-y-0.5 active:shadow-none;
+}
+
